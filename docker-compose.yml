@@ -1,0 +1,10 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "18604:8000"
+    environment:
+      MOCU_DB_PATH: /tmp/mocu_infiltrate.sqlite3
+    restart: unless-stopped
